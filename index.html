@@ -1,0 +1,302 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <title>Practice page</title>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Peta:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Young+Serif&display=swap" rel="stylesheet">
+
+    <style> 
+    body {
+        background: hsl(47, 88%, 63%);
+        font-family: Figtree;
+    } 
+
+    .container {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        padding: 20px;
+        width: 80%;
+        max-width: 400px;
+        height: 520px;
+        
+    }
+
+    .card {
+        position: absolute;
+        max-height: 530px;
+        width: 400px;
+        border-radius: 15px;
+        background: rgb(248, 248, 248);
+        border: 1px solid black;
+        padding: 20px;
+        box-sizing: border-box;
+        z-index: 999;
+    }
+    
+    .card-behind {
+        position: absolute;
+        top: 27px;
+        left: 28px;
+        width: 400px;
+        height: 530px;
+        border-radius: 17px;
+        background: rgb(0, 0, 0);
+        z-index: 001;
+    }
+    
+    .banner {
+        display: block;
+        width: 100%;
+        border-radius: 15px;
+    }
+
+    .learning-head{
+        display: inline-block;
+        background: hsl(47, 88%, 63%);
+        padding: 5px 11px;
+        border-radius: 5px;
+        margin-bottom: 0px;
+    }
+
+    div h2:hover {
+        color: hsl(47, 88%, 63%);
+        cursor: pointer;
+    }
+
+    p:nth-of-type(1) {
+            font-size: 14px;
+
+    }
+
+    p:nth-of-type(2) {
+        color: hsl(0, 0%, 42%);
+    
+    }
+
+    h2:nth-of-type(1) {
+        font-size: 23px;
+
+    }
+
+    .avatar {
+        position: inline-block;
+        padding: 5px;
+        width: 40px;
+    }
+
+    .greg {
+        display: flex;
+        margin-bottom: 0px;
+    }
+
+    .text{
+        margin: 20px 0px 0px 10px;
+        font-weight: bold;
+    }
+
+    /* Media Queries */
+
+    @media all and (max-with: 1536px) {
+        .card {
+            transition: 1s;
+        }
+    }
+    
+    @media all and (max-width: 992px) {
+      .card {
+            position: absolute;
+            max-height: 530px;
+            width: 350px;
+            border-radius: 15px;
+            background: rgb(248, 248, 248);
+            border: 1px solid black;
+            padding: 15px;
+            box-sizing: border-box;
+            z-index: 999;
+            font-size: 90%;
+            transition: 0.5s;
+      }
+
+      .card-behind {
+            position: absolute;
+            top: 27px;
+            left: 28px;
+            width: 350px;
+            height: 485px;
+            border-radius: 17px;
+            background: rgb(0, 0, 0);
+            z-index: 001;
+            transition: 0.5s;
+        }
+    }
+
+    @media all and (max-width: 768px) {
+      .card {
+            position: absolute;
+            max-height: 500px;
+            width: 300px;
+            border-radius: 15px;
+            background: rgb(248, 248, 248);
+            border: 1px solid black;
+            padding: 15px;
+            box-sizing: border-box;
+            z-index: 999;
+            font-size: 90%;
+      }
+
+      .card-behind {
+            position: absolute;
+            top: 27px;
+            left: 28px;
+            width: 300px;
+            height: 446px;
+            border-radius: 17px;
+            background: rgb(0, 0, 0);
+            z-index: 001;
+        }
+
+        h2:nth-of-type(1) {
+            font-size: 20px;
+        }
+
+    }
+
+    @media all and (max-width: 576px) {
+        
+      .card {
+            position: absolute;
+            max-height: 500px;
+            width: 280px;
+            border-radius: 15px;
+            background: rgb(248, 248, 248);
+            border: 1px solid black;
+            padding: 15px;
+            box-sizing: border-box;
+            z-index: 999;
+            font-size: 70%;
+      }
+
+      .card-behind {
+            position: absolute;
+            top: 27px;
+            left: 28px;
+            width: 280px;
+            height: 407px;
+            border-radius: 17px;
+            background: rgb(0, 0, 0);
+            z-index: 001;
+        }
+
+        p:nth-of-type(1) {
+            font-size: 12px;
+        }
+
+    }
+
+    @media all and (max-width: 480px) {
+        .card {
+            position: absolute;
+            max-height: 500px;
+            width: 280px;
+            border-radius: 15px;
+            background: rgb(248, 248, 248);
+            border: 1px solid black;
+            padding: 15px;
+            box-sizing: border-box;
+            z-index: 999;
+            font-size: 60%;
+      }
+
+      .card-behind {
+            position: absolute;
+            top: 27px;
+            left: 28px;
+            width: 280px;
+            height: 382px;
+            border-radius: 17px;
+            background: rgb(0, 0, 0);
+            z-index: 001;
+        }
+    }
+
+    @media all and (max-width: 410px) {
+       body {
+            
+       }
+
+       
+
+        .card {
+            position: absolute;
+            max-height: 370px;
+            max-width: 280px;
+            border-radius: 15px;
+            background: rgb(248, 248, 248);
+            border: 1px solid black;
+            padding: 15px;
+            box-sizing: border-box;
+            z-index: 2;
+            font-size: 70%;
+            transition: 0.5s;
+            box-sizing: border-box;
+      }
+
+      .card-behind {
+            position: absolute;
+            top: 27px;
+            left: 28px;
+            width: 280px;
+            height: 368px;
+            border-radius: 17px;
+            background: rgb(0, 0, 0);
+            z-index: 1;
+            transition: 0.5s;
+        }
+        
+        h2:nth-of-type(1) {
+            font-size: 16px;
+        }  
+
+        p:nth-of-type(1),
+        p:nth-of-type(2) {
+            font-size: 80%;
+        }
+
+
+    }
+
+    /* Media Queries */
+     
+    </style>
+</head>
+<body>
+   
+    <div class="container">
+    
+        <div class="card-behind"></div>
+        <div class="card">
+            <img src="Images/banner.svg" alt="banner" class="banner">
+        <div>
+            <h4 class="learning-head">Learning</h4>
+            <p>Published 21 Dec 2023</p>
+            <h2>HTML & CSS foundations</h2>
+            <p>These languages are teh backbone of every website, defining structure, content, and presentation.</p>
+        </div>
+            <div class="greg">
+            <img src="Images/avatar.webp" class="avatar"> 
+            <div class="text">Greg Hooper</div>
+            </div>
+        </div>
+    </div>
+
+
+
+</body>
+</html>
